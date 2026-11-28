@@ -8,25 +8,25 @@
 
 # Tanukura
 
-**AI Tools Advancing Agentic Programming &amp; Reproducible Research**
+**AI Tools for Full-Control Agentic Programming &amp; Open Research**
 
 <p>
   <a href="https://github.com/tanukura"><img src="https://img.shields.io/badge/Tanukura-Studio-BA2F1D?style=flat" alt="Tanukura Studio" /></a>
   <img src="https://img.shields.io/badge/Focus-Agentic_Programming-0EA5E9?style=flat" alt="Agentic Programming" />
-  <img src="https://img.shields.io/badge/Discipline-Research_Support-10B981?style=flat" alt="Research Support" />
-  <img src="https://img.shields.io/badge/Design-Composable_Primitives-7C3AED?style=flat" alt="Composable Primitives" />
+  <img src="https://img.shields.io/badge/Community-Health_%26_Sciences-10B981?style=flat" alt="Health &amp; Sciences Research" />
+  <img src="https://img.shields.io/badge/Control-Local--First-7C3AED?style=flat" alt="Local-First Control" />
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/Execution-Local--First-009688?style=flat" alt="Local-First" />
-  <img src="https://img.shields.io/badge/Verification-Deterministic-F59E0B?style=flat" alt="Deterministic Verification" />
+  <img src="https://img.shields.io/badge/Design-Composable_Primitives-009688?style=flat" alt="Composable Primitives" />
+  <img src="https://img.shields.io/badge/Workflows-User--Owned-F59E0B?style=flat" alt="User-Owned Workflows" />
   <img src="https://img.shields.io/badge/Boundaries-Inspectable-52525B?style=flat" alt="Inspectable Boundaries" />
 </p>
 
 <p>
   <em>
-    Creating focused AI tooling to help advance autonomous software engineering
-    and support rigorous, reproducible research.
+    Giving developers full control over their AI development while building tools
+    that connect with and give back to the research community across health, sciences, and beyond.
   </em>
 </p>
 
@@ -36,19 +36,19 @@
 
 ## Focus
 
-- **Agentic Programming** — Foundational tooling for autonomous software development, helping agents reason over codebases, verify edits, and collaborate reliably alongside human engineers.
-- **Research Support** — Clear instrumentation for empirical inquiry, making multi-step agent behavior observable, comparable, and straightforward to inspect.
-- **Composable Primitives** — Small, well-defined building blocks with explicit interfaces that fit cleanly into developer environments and experimental pipelines.
-- **Grounded Verification** — Deterministic checks and reproducible execution paths so advances in agent capability rest on measured outcomes rather than guesswork.
+- **Agentic Programming** — Foundational tooling for autonomous software development, helping engineers direct, verify, and collaborate with coding agents on their own terms.
+- **Full User Control** — Local-first tools that keep your models, workflows, and decisions in your hands, with no lock-in and no hidden layers.
+- **Connecting to Research** — Tools that help bridge everyday engineering with current findings and give back to the research community in health, sciences, and open inquiry.
+- **Composable Primitives** — Small, disciplined building blocks with clear interfaces that fit naturally into existing development environments.
 
 ## Principles
 
-- **Clarity over opacity** — Context, state transitions, and tool boundaries remain legible end to end.
-- **Built for inquiry** — Lightweight, scriptable software that stays candid about failure modes as well as capabilities.
-- **Inspectable by default** — Plain formats, minimal moving parts, and local-first execution keep work portable across machines and collaborators.
+- **Ownership first** — Your AI development belongs to you; tools run where you work and leave you in complete control of your environment and data.
+- **Give back to research** — Progress in health, science, and computing is shared; we build to support and contribute to open research communities.
+- **Clarity over opacity** — Prompts, tool boundaries, and outputs stay plain, legible, and straightforward to inspect.
 
 ---
 
 <div align="center">
-  <sub>Public tools, experiments, and documentation are published to <a href="https://github.com/tanukura"><strong>github.com/tanukura</strong></a> as they mature.</sub>
+  <sub>Public tools, repositories, and documentation are published to <a href="https://github.com/tanukura"><strong>github.com/tanukura</strong></a> as they mature.</sub>
 </div>
